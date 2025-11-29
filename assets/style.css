@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: #eaf1ff;
+}
+
+h1, h2 {
+  color: #003087;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+}
+
+input, button {
+  margin: 8px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #0057ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #003bb7;
+}
+
+.btn {
+  background: #0057ff;
+  color: white;
+  padding: 15px;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 6px;
+}
